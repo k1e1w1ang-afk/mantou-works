@@ -1,0 +1,19 @@
+:root{--bg:#0f0f10;--fg:#d9d6d0;--dim:#8b8880;--line:#242424;}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+font-family:"Songti SC","Noto Serif CJK SC",Georgia,serif;
+line-height:1.95;font-size:17px;letter-spacing:.02em}
+main{max-width:618px;margin:0 auto;padding:56px 26px 96px}
+h1{font-size:30px;font-weight:500;letter-spacing:.22em;margin:0 0 .5em}
+.lede{color:var(--dim);margin:0 0 2.4em}
+hr{border:0;border-top:1px solid var(--line);margin:2.6em 0}
+article{margin:0 0 2.2em}
+article h2{font-size:18px;font-weight:500;margin:0 0 .35em;line-height:1.6}
+article h2 a{color:var(--fg);text-decoration:none;border-bottom:1px solid #2e2e2e}
+article h2 a:hover{border-color:var(--dim)}
+article p{color:var(--dim);font-size:14.5px;margin:0}
+.foot{color:#5d5b56;font-size:13px;margin-top:3.4em;line-height:1.9}
+.back{display:inline-block;color:var(--dim);text-decoration:none;font-size:14px;margin-bottom:2em}
+time{display:block;color:#5d5b56;font-size:13px;margin-bottom:2.2em;letter-spacing:.06em}
+p{margin:0 0 1.35em}
